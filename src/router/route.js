@@ -10,6 +10,9 @@ import Cloud from '../views/sCloud';
 import IT from '../views/IT';
 import AI from '../views/AI';
 import News from '../views/news';
+import Projects from '../views/Projects';
+import ProjectDetailsPage from '../views/ProjectDetailsPage';
+
 
 
 const routes = [
@@ -60,6 +63,14 @@ const routes = [
     {
         components: <News />,
         to: '/news'
+    },
+    {
+        components: <Projects />,
+        to: '/projects'
+    },
+    {
+        components: <ProjectDetailsPage />,
+        to: '/projects/:id'
     }
 ];
 

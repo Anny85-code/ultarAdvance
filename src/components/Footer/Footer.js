@@ -65,7 +65,7 @@ const Footer = () => {
               </div>
               <div className={`col-lg-3 col-sm-6 ${styles.contain}`}>
                 <p className={styles.head}> Information</p>{" "}
-                <Link to="/projectDetails?id=7" className={styles.link}>
+                <Link to="/projects" className={styles.link}>
                   {" "}
                   <p className={styles.text}>Projects</p>
                 </Link>

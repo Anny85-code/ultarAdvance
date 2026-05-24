@@ -183,6 +183,32 @@ const NavbarMain = () => {
                 </NavDropdown.Item>{" "}
               </NavDropdown>
               <NavLink
+                to="/projects"
+                className={`${styles.nav_text} nav-link ${
+                  activeNav[1] ? styles.active : ""
+                }`}
+                style={{ marginTop: "8px" }}
+                onClick={() => {
+                  handleActiveNav(1);
+                  closeNav();
+                }}
+              >
+                Projects
+              </NavLink>
+               <NavLink
+                to="/news"
+                className={`${styles.nav_text} nav-link ${
+                  activeNav[1] ? styles.active : ""
+                }`}
+                style={{ marginTop: "8px" }}
+                onClick={() => {
+                  handleActiveNav(1);
+                  closeNav();
+                }}
+              >
+                News
+              </NavLink>
+              <NavLink
                 to="/contactUs"
                 className={` ${styles.nav_text} nav-link ${
                   activeNav[3] ? styles.active : ""

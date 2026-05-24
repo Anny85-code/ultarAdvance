@@ -2,6 +2,8 @@ import React, { useState, useEffect } from "react";
 import { ClipLoader } from "react-spinners";
 import styles from './News.module.scss';
 import defaultImage from '../../../src/assets/anews.jpg';
+import logo from '../../../src/assets/a12.png';
+import BannerHead from "../../../src/utility/bannerHead";
 
 const NewsFetch = () => {
   const [articles, setArticles] = useState([]);
@@ -60,7 +62,20 @@ const NewsFetch = () => {
 
   return (
     <div className={styles.main}>
-      <h1>News and Happenings</h1>
+      {/* <div className={styles.mainBanner}>
+        <div className={styles.innerBanner}>
+          <p>KEEP UP WITH US</p>
+        </div>
+      </div> */}
+      <BannerHead mainClass={styles.mainBanner} innerClass={styles.innerBanner} text="KEEP UP WITH US" />
+      <div className={styles.logo}>
+        {" "}
+        <img src={logo} alt="logo" />
+        <p>
+          Ultra<span>Advance</span>
+        </p>
+        <h5>Integrated Services Limited</h5>
+      </div>
       <div className={styles.cont}>
         {articles.slice(0, 20).map((article, index) => (
           <div key={index} className={styles.card}>
@@ -69,12 +84,15 @@ const NewsFetch = () => {
               alt="pix"
               className={styles.img}
             />
-            <p className={styles.date}>{formatDate(article.pubDate)}</p>
-            <h2 className={styles.title}>{article.title}</h2>
-            <p className={styles.des}>{stripHtml(article.description)}</p>
-            <a href={article.link} target="_blank" rel="noopener noreferrer">
-              Read more
-            </a>
+            <div className={styles.content}>
+              {" "}
+              <p className={styles.date}>{formatDate(article.pubDate)}</p>
+              <h2 className={styles.title}>{article.title}</h2>
+              <p className={styles.des}>{stripHtml(article.description)}</p>
+              <a href={article.link} target="_blank" rel="noopener noreferrer">
+                Read more
+              </a>
+            </div>
           </div>
         ))}
       </div>
