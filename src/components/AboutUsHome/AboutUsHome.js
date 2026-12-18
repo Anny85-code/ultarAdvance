@@ -18,7 +18,7 @@ const AboutUsHome = () => {
             </p>
             <div data-aos="zoom-in">
               <p className={styles.content}>
-                UtraAdvance limited specialize in providing a range of services
+                UtraAdvance Integrated Services limited specialize in providing a range of services
                 to help businesses achieve their goals in a sustainable and
                 efficient manner. With decades of combined experience in
                 logistics, waste management, and construction, our team is

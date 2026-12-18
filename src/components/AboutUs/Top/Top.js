@@ -14,7 +14,7 @@ const Top = () => {
         Logistics and General Merchandise
       </p>
       <p data-aos="fade-up" data-aos-offset="80" className={styles.content}>
-        UtraAdvance Limited is a diversified company with expertise in oil and
+        UtraAdvance Integrated Services Limited is a diversified company with expertise in oil and
         gas, waste management, logistics, and construction. We are committed to
         delivering high-quality services that meet the needs of our clients and
         contribute to the sustainable development of the communities in which we

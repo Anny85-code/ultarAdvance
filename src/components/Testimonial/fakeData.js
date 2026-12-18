@@ -4,6 +4,7 @@ import image3 from "../../assets/home/test1.png";
 import image4 from "../../assets/home/testimonial1.png";
 import image5 from "../../assets/home/test4.jpeg";
 import image6 from "../../assets/home/test2.webp";
+import image7 from "../../assets/ganem.png";
 
 export const fakeData = [
   {
@@ -53,5 +54,13 @@ export const fakeData = [
     profession: "Project Manager at MNO Corporation",
     message:
       "We have been working with this company for several months and have been impressed with their responsiveness and commitment to meeting our needs. They have provided us with efficient and effective logistics solutions that have helped us to streamline our operations and improve our bottom line. Their team is always professional, friendly, and willing to go the extra mile to ensure that we are satisfied with their services",
+  },
+  {
+    id: 7,
+    img: image7,
+    name: "Chief Ghanem Rasbeih",
+    profession: "CEO RAS Premium Construction Limited",
+    message:
+      "Working with UltraAdvance Integrated Services Ltd on the Aviation Village landscaping project was a great experience. Their professionalism, quality workmanship, attention to detail, and commitment to timely delivery were impressive. We highly recommend them for landscaping and construction projects.",
   },
 ];
