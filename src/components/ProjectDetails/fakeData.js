@@ -23,10 +23,10 @@ import ss from '../../assets/projectDetails/warehouse3.jpeg';
 import ssbg from '../../assets/projectDetails/warehouse1.jpeg';
 import oop from '../../assets/projectDetails/oil2.jpg';
 import oopbg from '../../assets/projectDetails/oil1.jpeg';
-import blocks from '../../assets/projectDetails/blocks1.jpg';
-import blocks2 from '../../assets/projectDetails/blocks2.jpg';
-import blocks3 from '../../assets/projectDetails/blocks3.jpg';
-import blocks5 from '../../assets/projectDetails/blocks5.jpg';
+import solar from '../../assets/projects/solar.webp';
+import mcr from '../../assets/projects/mcr.jpg';
+import mcr2 from '../../assets/projects/mcr2.jpg';
+import gen from '../../assets/projects/gen.jpg';
 
 const fakeData = [
   {
@@ -182,7 +182,7 @@ const fakeData = [
   },
   {
     id: 7,
-    banner: blocks,
+    banner: solar,
     title: "Project Details",
     heading: "Building- Construction",
     subHeading:
@@ -192,18 +192,18 @@ const fakeData = [
       categories: "Power/Electrical",
       date: "16 August 2024",
       tags: "Renewable Energy Electrical",
-      img: blocks5,
+      img: mcr,
     },
     para1:
-      "Our team successfully completed block molding for the Eauxwell project, producing durable nine-inch blocks with precision and efficiency. Using premium cement and sharp sand, we molded and carefully stacked thousands of blocks, adhering to strict quality standards. This effort ensured a solid foundation for the client's construction goals and timelines. ",
+      "Our team successfully executed the solar power station project, delivering reliable and sustainable energy solutions with precision and efficiency. Using high-quality solar panels, inverters, batteries, and advanced electrical systems, we installed and integrated a dependable power infrastructure tailored to the client’s energy needs. Every stage of the project was carried out in compliance with strict safety and quality standards, ensuring long-term performance and durability. ",
     para2:
-      "We conducted a detailed material forecast, accurately estimating cement, sand, and water requirements to minimize waste. By carefully measuring and monitoring usage, our team ensured efficient resource management, maintaining quality while preventing excess or shortages. This approach optimized costs and upheld our commitment to sustainability and operational excellence.",
+      "We conducted a comprehensive energy assessment and technical planning process, accurately estimating power demands, equipment capacity, and installation requirements to maximize efficiency and minimize operational waste. Through careful system design, load balancing, and performance monitoring, our team ensured optimal energy generation and storage while maintaining cost-effectiveness and environmental sustainability. This strategic approach reinforced our commitment to innovation, reliability, and operational excellence.",
     para3:
-      "The results were outstanding. Our meticulous planning and execution delivered durable nine-inch blocks with consistent quality, meeting project specifications. Efficient resource management minimized waste, reducing costs and ensuring sustainability. The client was highly satisfied with the timely delivery and precision, reinforcing our reputation for excellence in block molding and construction",
+      "The results were exceptional. Our meticulous planning and execution delivered a high-performance solar power system capable of providing stable, clean, and uninterrupted energy. Efficient resource management reduced installation costs and optimized system output, ensuring sustainability and long-term value for the client. The project was completed on schedule, exceeding client expectations and strengthening our reputation for excellence in renewable energy solutions and infrastructure development.",
     summary:
-      "We delivered durable, high-quality blocks on time, minimized waste through efficient resource management, and exceeded client expectations with precision.",
-    img1: blocks2,
-    img2: blocks3,
+      "We delivered a reliable, high-efficiency solar power solution on time, optimized energy performance through strategic resource management, and exceeded client expectations with quality, precision, and sustainability.",
+    img1: mcr2,
+    img2: gen,
   },
 ];
 export default fakeData;

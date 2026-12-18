@@ -4,7 +4,7 @@ import img3 from '../../assets/caseStudy/tpandfrieght.jpeg';
 import img4 from '../../assets/caseStudy/oilandgas.jpg';
 import img5 from '../../assets/caseStudy/constructionM.jpeg';
 import img6 from '../../assets/caseStudy/IndustrialWarehousing.jpg';
-import blocks from '../../assets/caseStudy/blocks.jpg';
+import solar from '../../assets/projects/solar.webp';
 
 const fakeData = [
   {
@@ -54,7 +54,7 @@ const fakeData = [
     id: 7,
     designation: "Building Construction",
     title: "Architecture and engineering",
-    img: blocks,
+    img: solar,
     category: "Construction",
   },
 ];
