@@ -7,6 +7,7 @@ import insta from '../../assets/home/insta.png';
 import map from "../../assets/svgs/map-pionter.svg";
 import globe from "../../assets/svgs/globe19.svg";
 import phone from "../../assets/svgs/phone-black.svg";
+import x from "../../assets/home/x.webp";
 
 const Footer = () => {
   const Foter = () => new Date().getFullYear();
@@ -16,7 +17,7 @@ const Footer = () => {
         <div className="container">
           <div className={`${styles.row}`}>
             <div className={`col-lg-3 col-sm-6 ${styles.contain}`}>
-              <p className={styles.logo}>UltraAdvance Limited </p>{" "}
+              <p className={styles.logo}>UltraAdvance Integrated Services Limited</p>{" "}
               <p className={styles.text}>
                 Building the future requires a strong foundation, a clear
                 vision, and a trusted partner. We are committed to providing the
@@ -36,6 +37,9 @@ const Footer = () => {
                 </a>
                 <a href="#linkedIn" rel="noopener noreferrer" target="_blank">
                   <img src={insta} alt="insta" className={styles.img} />
+                </a>
+                <a href="https://x.com/ULTRAADVANCE1" rel="noopener noreferrer" target="_blank">
+                  <img src={x} alt="x" className={styles.img} />
                 </a>
               </div>
             </div>
@@ -93,7 +97,7 @@ const Footer = () => {
                 </div>{" "}
                 <div className={styles.textCont}>
                   <img src={globe} alt="icon" />{" "}
-                  <p className={styles.text}> www.ultraadvance.services </p>
+                  <p className={styles.text}>www.ultra-advance.com.ng </p>
                 </div>{" "}
               </div>{" "}
             </div>

@@ -1,34 +1,63 @@
 // fakeData.js
-import solar from '../../assets/projects/solar.webp';
-import projectImage1 from '../../assets/projects/20251017_80329AMByGPSMapCamera@-857604530.jpg';
-import projectImage2 from '../../assets/projects/20251017_80637AMByGPSMapCamera@415930798.jpg';
-import projectImage3 from '../../assets/projects/20251017_80735AMByGPSMapCamera@1237993453.jpg';
-import residential from '../../assets/projects/residential.webp';
-import school from '../../assets/projects/school1.webp';
-import government from '../../assets/projects/government.webp';
-import hospital from '../../assets/projects/hospital.webp';
-import road from '../../assets/projects/rd.webp';
+import solar from "../../assets/projects/solar.webp";
+import projectImage1 from "../../assets/projects/solar1.webp";
+import projectImage2 from "../../assets/projects/mcr3.jpg";
+import projectImage3 from "../../assets/projects/wtc1.jpg";
+import residential from "../../assets/projects/residential2.webp";
+import school from "../../assets/projects/school1.webp";
+import government from "../../assets/projects/government2.jpg";
+import hospital from "../../assets/projects/hospital.webp";
+import road from "../../assets/projects/rd.webp";
+import isnpec from "../../assets/projects/inspect.jpg";
+import mcr from "../../assets/projects/mcr.jpg";
+import aviation from "../../assets/projects/avitaion village.jpg";
+import aviation1 from "../../assets/projects/aviation1.jpg";
+import aviation2 from "../../assets/projects/aviation2.jpg";
+import akpabiosch1 from "../../assets/projects/akpabio sch1.jpg";
+import akpabiosch2 from "../../assets/projects/akpabio sch2.jpg";
+import cng from "../../assets/projects/cng station.jpg";
+import cng2 from "../../assets/projects/cng1.jpg";
+import cng3 from "../../assets/projects/cng2.jpg";
 
 const projects = [
   {
-    id: "uniuyo-block-work",
+    id: "uniuyo-solar-power",
     title: "Solar Power Project",
     location: "Akwa Ibom, Nigeria",
     category: "Construction",
-    description:
-      "Building of a 2.9MW Solar power generation infrastructure.",
+    description: "University of Uyo Solar Power Project",
+
     coverImage: solar,
     images: [
-      projectImage1,projectImage2,projectImage3
+      {
+        img: projectImage1,
+        des: "Building of a 2.9MW Solar power generation infrastructure.",
+      },
+      {
+        img: projectImage2,
+        des: "MCR Building at the Uniuyo Solar Power Project",
+      },
+      {
+        img: projectImage3,
+        des: "WTC Building at the Uniuyo Solar Power Project",
+      },
+      {
+        img: isnpec,
+        des: "Site Inpection by Officials of Government at the Uniuyo Solar Power Project ",
+      },
+      {
+        img: mcr,
+        des: "MCR Equipment installed and fully functional ",
+      },
     ],
     status: "ongoing",
     year: 2024,
   },
   {
-    id: "residential-foundation",
+    id: "residential",
     title: "Residential",
     location: "Port Harcourt, Nigeria",
-    description: "Foundation and reinforcement work for private residence.",
+    description: ["Foundation and reinforcement work for private residence."],
     coverImage: residential,
     images: ["/projects/residential/1.jpg", "/projects/residential/2.jpg"],
     status: "completed",
@@ -38,9 +67,20 @@ const projects = [
     id: "school-construction",
     title: "School",
     location: "Port Harcourt, Nigeria",
-    description: "Construction of Schools with cutting-edge technology to meet world class standard.",
+    description: [
+      "Construction of Schools with cutting-edge technology to meet world class standard.",
+    ],
     coverImage: school,
-    images: ["/projects/residential/1.jpg", "/projects/residential/2.jpg"],
+    images: [
+      {
+        img: akpabiosch2,
+        des: "Building of the main hostel, Akpabio University, Uyo.",
+      },
+      {
+        img: akpabiosch1,
+        des: "Construction of Internal roads, Akpabio University, Uyo.",
+      },
+    ],
     status: "completed",
     year: 2025,
   },
@@ -48,9 +88,36 @@ const projects = [
     id: "government",
     title: "Government",
     location: "Abuja, Nigeria",
-    description: "Construction of Government Building with cutting-edge technology to meet world class standard.",
+    description: [
+      "Construction of Government Building with cutting-edge technology to meet world class standard.",
+    ],
     coverImage: government,
-    images: ["/projects/residential/1.jpg", "/projects/residential/2.jpg"],
+    images: [
+      {
+        img: aviation,
+        des: "Building of a 2 bedroom bungalow at the Aviation Village, Uyo.",
+      },
+      {
+        img: aviation1,
+        des: "Construction of internal roads at the Aviation Village, Uyo.",
+      },
+      {
+        img: aviation2,
+        des: "Landscaping at the Aviation Village, Uyo.",
+      },
+      {
+        img: cng,
+        des: "Construction of the Conversion Center, CNG gas station at the Permanent site, University of Uyo.",
+      },
+      {
+        img: cng3,
+        des: "Construction of the CNG gas station Canopy at the Permanent site, University of Uyo.",
+      },
+      {
+        img: cng2,
+        des: "Installation of the CNG gas Canisters at the Permanent site, University of Uyo.",
+      },
+    ],
     status: "completed",
     year: 2025,
   },
@@ -58,7 +125,9 @@ const projects = [
     id: "hospital",
     title: "Hospital",
     location: "Calabar, Nigeria",
-    description: "Construction of Ultra-modern Hospital with cutting-edge technology to meet world class standard.",
+    description: [
+      "Construction of Ultra-modern Hospital with cutting-edge technology to meet world class standard.",
+    ],
     coverImage: hospital,
     images: ["/projects/residential/1.jpg", "/projects/residential/2.jpg"],
     status: "completed",
@@ -68,7 +137,9 @@ const projects = [
     id: "road",
     title: "Road-Construction",
     location: "Uyo, Nigeria",
-    description: "Construction of Dual Carriage-way with cutting-edge technology to meet world class standard.",
+    description: [
+      "Construction of Dual Carriage-way with cutting-edge technology to meet world class standard.",
+    ],
     coverImage: road,
     images: ["/projects/residential/1.jpg", "/projects/residential/2.jpg"],
     status: "completed",

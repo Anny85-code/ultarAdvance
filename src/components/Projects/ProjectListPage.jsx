@@ -31,17 +31,6 @@ const ProjectListPage = () => {
             key={project.id}
             className={styles.card}
           >
-            {/* <img
-              src={project.coverImage}
-              alt={project.title}
-              className={styles.image}
-            />
-
-            <div className={styles.content}>
-              <h2>{project.title}</h2>
-              <p>{project.location}</p>
-              <span className={styles.status}>{project.status}</span>
-            </div> */}
             <BannerHead
               mainClass={styles.cardBanner}
               innerClass={styles.cardInnerBanner}

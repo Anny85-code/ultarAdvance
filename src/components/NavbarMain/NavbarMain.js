@@ -51,20 +51,25 @@ const NavbarMain = () => {
         expanded={expand}
       >
         <Container>
-          <div href="/" className={styles.logo_container}>
-            <div className={styles.logo_sub_container}>
-              {" "}
-              <img
-                src={logo}
-                height={70}
-                width={70}
-                alt="logo"
-                className={styles.icon}
-              />
-              <Navbar.Brand href="/" className={styles.logo}>
-                <span className={styles.color_span}>Ultra</span>Advance
-              </Navbar.Brand>
+          <div className={styles.main_main_logo}>
+            <div href="/" className={styles.logo_container}>
+              <div className={styles.border}>
+                {" "}
+                <div className={styles.logo_sub_container}>
+                  {" "}
+                  <img
+                    src={logo}
+                    height={70}
+                    width={70}
+                    alt="logo"
+                    className={styles.icon}
+                  />
+                </div>
+              </div>
             </div>
+            <Navbar.Brand href="/" className={styles.logo}>
+              <span className={styles.color_span}>ULTRA</span>ADVANCE
+            </Navbar.Brand>
           </div>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav">
@@ -195,7 +200,7 @@ const NavbarMain = () => {
               >
                 Projects
               </NavLink>
-               <NavLink
+              <NavLink
                 to="/news"
                 className={`${styles.nav_text} nav-link ${
                   activeNav[1] ? styles.active : ""
