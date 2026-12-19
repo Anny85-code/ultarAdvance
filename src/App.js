@@ -6,6 +6,7 @@ import './App.css';
 import routes from './router/route';
 import ScrollToTop from './components/ScrollToTop/ScrollToTop';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import CookieConsent from "./components/CookieConsent/CookieConsent";
 
 function App() {
   // Animation global setting 
@@ -44,6 +45,7 @@ function App() {
         </div>
         <Footer />
       </div>
+      <CookieConsent />
     </Router>
   );
 }
