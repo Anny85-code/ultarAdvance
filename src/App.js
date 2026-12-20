@@ -4,9 +4,10 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 import './App.css';
 import routes from './router/route';
-import ScrollToTop from './components/ScrollToTop/ScrollToTop';
+import ScrollToTop from './components/BackToTopButton/ScrollToTop';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import CookieConsent from "./components/CookieConsent/CookieConsent";
+import ScrollToTopOnRouteChange from "./components/ScrollToTopOnRouteChange/ScrollToTopOnRouteChange";
 
 function App() {
   // Animation global setting 
@@ -34,6 +35,7 @@ function App() {
   return (
     <Router>
       <ScrollToTop />
+      <ScrollToTopOnRouteChange />
       <div className="App">
         <NavbarMain />
         <div className="content">

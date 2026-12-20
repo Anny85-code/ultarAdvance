@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from "react";
 import styles from "./News.module.scss";
 import defaultImage from "../../../src/assets/anews.jpg";
-// import logo from "../../../src/assets/a12.png";
 import logo from "../../../src/assets/latest-logo.png";
 import BannerHead from "../../../src/utility/bannerHead";
 import UltraAdvanceLoader from "../UltraAdvanceLoader/UltraAdvanceLoader";
@@ -158,12 +157,6 @@ function NewsCardImage({ article, defaultImage }) {
 
       <div className={styles.logo}>
         <img src={logo} alt="logo" />
-
-        {/* <p>
-          Ultra<span>Advance</span>
-        </p>
-
-        <h5>Integrated Services Limited</h5> */}
       </div>
 
       {loading && (
