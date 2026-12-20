@@ -12,6 +12,8 @@ import AI from '../views/AI';
 import News from '../views/news';
 import Projects from '../views/Projects';
 import ProjectDetailsPage from '../views/ProjectDetailsPage';
+import PrivacyPolicy from "../views/privacyPolicy";
+import CookiePolicy from "../views/cookiesPolicy";
 
 
 
@@ -71,6 +73,14 @@ const routes = [
     {
         components: <ProjectDetailsPage />,
         to: '/projects/:id'
+    },
+    {
+        components: <PrivacyPolicy />,
+        to: '/privacy-policy'
+    },
+    {
+        components: <CookiePolicy />,
+        to: '/cookie-policy'
     }
 ];
 
