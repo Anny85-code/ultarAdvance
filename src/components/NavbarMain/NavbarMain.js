@@ -3,7 +3,8 @@ import { Nav, Navbar, Container, NavDropdown } from 'react-bootstrap';
 import styles from './NavbarMain.module.css';
 import { NavLink } from 'react-router-dom';
 import { Link } from 'react-router-dom';
-import logo from '../../../src/assets/a12.png';
+// import logo from '../../../src/assets/a12.png';
+import logo from '../../../src/assets/latest-logo-g.png';
 const NavbarMain = () => {
   const [show, setShow] = useState(false);
   const [activeNav, setActiveNav] = useState([true, false, false, false]);
@@ -52,24 +53,26 @@ const NavbarMain = () => {
       >
         <Container>
           <div className={styles.main_main_logo}>
-            <div href="/" className={styles.logo_container}>
-              <div className={styles.border}>
+            <div className={styles.logo_container}>
+              {/* <div className={styles.border}> */}{" "}
+              <div className={styles.logo_sub_container}>
                 {" "}
-                <div className={styles.logo_sub_container}>
-                  {" "}
+                <a href="/">
                   <img
                     src={logo}
-                    height={70}
-                    width={70}
+                    height={120}
+                    width={170}
                     alt="logo"
                     className={styles.icon}
+                    href="/"
                   />
-                </div>
+                </a>
+                {/* </div> */}
               </div>
             </div>
-            <Navbar.Brand href="/" className={styles.logo}>
+            {/* <Navbar.Brand href="/" className={styles.logo}>
               <span className={styles.color_span}>ULTRA</span>ADVANCE
-            </Navbar.Brand>
+            </Navbar.Brand> */}
           </div>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav">
