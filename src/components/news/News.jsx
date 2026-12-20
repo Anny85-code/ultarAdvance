@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import styles from "./News.module.scss";
 import defaultImage from "../../../src/assets/anews.jpg";
-import logo from "../../../src/assets/latest-logo.png";
+import logo from "../../../src/assets/latest-logo-g.png";
 import BannerHead from "../../../src/utility/bannerHead";
 import UltraAdvanceLoader from "../UltraAdvanceLoader/UltraAdvanceLoader";
 
