@@ -1,0 +1,75 @@
+
+.ua-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.ua-loader-ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  padding: 5px;
+  background: conic-gradient(
+    from 0deg,
+    #1769aa,
+    #b8c1cc,
+    transparent,
+    #1769aa
+  );
+  animation: ua-spin 1.2s linear infinite;
+}
+
+.ua-loader-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+  background: white;
+  padding: 5px;
+}
+
+.ua-small .ua-loader-ring {
+  width: 40px;
+  height: 40px;
+}
+
+.ua-medium .ua-loader-ring {
+  width: 65px;
+  height: 65px;
+}
+
+.ua-large .ua-loader-ring {
+  width: 90px;
+  height: 90px;
+}
+
+.ua-loader p {
+  color: #1769aa;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+  animation: ua-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes ua-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ua-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ua-loader-ring,
+  .ua-loader p {
+    animation: none;
+  }
+}

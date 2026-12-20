@@ -1,0 +1,107 @@
+
+.legal-page {
+  width: 100%;
+  min-height: 70vh;
+  padding: 80px 20px;
+  background: #fff;
+  color: #333;
+  text-align: left;
+}
+
+.legal-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.legal-eyebrow {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.legal-container h1 {
+  font-size: clamp(32px, 5vw, 46px);
+  line-height: 1.2;
+  margin-bottom: 12px;
+  color: #172b4d;
+}
+
+.legal-updated {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.legal-container p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.legal-container section {
+  margin-top: 38px;
+}
+
+.legal-container h2 {
+  font-size: 23px;
+  color: #172b4d;
+  margin-bottom: 16px;
+}
+
+.legal-container h3 {
+  font-size: 18px;
+  color: #263f63;
+  margin: 24px 0 12px;
+}
+
+.legal-container ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+.legal-container li {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.legal-container a {
+  color: #1769aa;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+.legal-container a:hover {
+  color: #0b4778;
+}
+
+.legal-container code {
+  background: #f1f5f9;
+  padding: 4px 8px;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+.legal-back {
+  margin-top: 45px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .legal-page {
+    padding: 50px 18px;
+  }
+
+  .legal-container h2 {
+    font-size: 20px;
+  }
+
+  .legal-container p,
+  .legal-container li {
+    font-size: 15px;
+  }
+}
