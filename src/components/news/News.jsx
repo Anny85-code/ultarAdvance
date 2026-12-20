@@ -1,9 +1,10 @@
 import React, { useState, useEffect } from "react";
-import { ClipLoader } from "react-spinners";
 import styles from "./News.module.scss";
 import defaultImage from "../../../src/assets/anews.jpg";
-import logo from "../../../src/assets/a12.png";
+// import logo from "../../../src/assets/a12.png";
+import logo from "../../../src/assets/latest-logo.png";
 import BannerHead from "../../../src/utility/bannerHead";
+import UltraAdvanceLoader from "../UltraAdvanceLoader/UltraAdvanceLoader";
 
 const NewsFetch = () => {
   const [articles, setArticles] = useState([]);
@@ -133,10 +134,7 @@ function NewsCardImage({ article, defaultImage }) {
 
   if (loading) {
     return (
-      <div className={styles.spinnerContainer}>
-        <ClipLoader color="#3498db" size={50} />
-        <p>Loading...</p>
-      </div>
+      <UltraAdvanceLoader size="medium" message="Loading news..." />
     );
   }
   if (error) return <p>Error: {error}</p>;
@@ -161,18 +159,15 @@ function NewsCardImage({ article, defaultImage }) {
       <div className={styles.logo}>
         <img src={logo} alt="logo" />
 
-        <p>
+        {/* <p>
           Ultra<span>Advance</span>
         </p>
 
-        <h5>Integrated Services Limited</h5>
+        <h5>Integrated Services Limited</h5> */}
       </div>
 
       {loading && (
-        <div className={styles.spinnerContainer}>
-          <ClipLoader color="#3498db" size={50} />
-          <p>Loading...</p>
-        </div>
+        <UltraAdvanceLoader size="medium" message="Loading news..." />
       )}
 
       {error && <p>Error: {error}</p>}
@@ -184,7 +179,6 @@ function NewsCardImage({ article, defaultImage }) {
               key={article.guid || article.link || index}
               className={styles.card}
             >
-
               <NewsCardImage article={article} defaultImage={defaultImage} />
 
               <div className={styles.content}>
